@@ -1,0 +1,1 @@
+work/3d/venv/lib/python3.11/site-packages/bpy/__init__.so filter=lfs diff=lfs merge=lfs -text

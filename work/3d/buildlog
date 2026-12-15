@@ -1,0 +1,1962 @@
+geometry 0.2 977
+Info: Saved as "三楼服装直播基地.blend"
+Saved 0.2705979347229004
+INFO Draco mesh compression is available, use library at /Users/lizhaowei/Downloads/办公室设计/work/3d/venv/lib/python3.11/site-packages/bpy/4.5/scripts/addons_core/io_scene_gltf2/libextern_draco.dylib
+18:48:14 | INFO: Starting glTF 2.0 export
+18:48:14 | INFO: Extracting primitive: 基本构件
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 高差台阶 1.20m
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 高差台阶 1.20m.001
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 错层栏杆
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 错层栏杆.001
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 错层栏杆末端
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 000
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 001
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 001.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 002
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 002.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 003
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 004
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 004.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 005
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 006
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 006.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 007
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 008
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 008.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 009
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 010
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 010.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 011
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 011.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 012
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 013
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 013.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 014
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 015
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 015.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 016
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 017
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 017.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 018
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 0 / 0
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 8 / 0
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 16 / 0
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 24 / 0
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 32 / 0
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 40 / 0
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 48 / 0
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 56 / 0
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 0 / 7.6
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 8 / 7.6
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 16 / 7.6
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 24 / 7.6
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 32 / 7.6
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 40 / 7.6
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 48 / 7.6
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 56 / 7.6
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 0 / 10
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 8 / 10
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 16 / 10
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 24 / 10
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 32 / 10
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 40 / 10
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 48 / 10
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 56 / 10
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 0 / 17.8
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 8 / 17.8
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 16 / 17.8
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 24 / 17.8
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 32 / 17.8
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 40 / 17.8
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 48 / 17.8
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 56 / 17.8
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 0 / 25.5
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 8 / 25.5
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 16 / 25.5
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 24 / 25.5
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 32 / 25.5
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 40 / 25.5
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 48 / 25.5
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 56 / 25.5
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 0 / 33.2
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 8 / 33.2
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 16 / 33.2
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 24 / 33.2
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 32 / 33.2
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 40 / 33.2
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 48 / 33.2
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 56 / 33.2
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 0 / 40.9
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 8 / 40.9
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 16 / 40.9
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 24 / 40.9
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 32 / 40.9
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 40 / 40.9
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 48 / 40.9
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 56 / 40.9
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 0 / 48.38
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 8 / 48.38
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 16 / 48.38
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 24 / 48.38
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 32 / 48.38
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 40 / 48.38
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 48 / 48.38
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 56 / 48.38
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 0 / 48.68
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 8 / 48.68
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 16 / 48.68
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 24 / 48.68
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 32 / 48.68
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 40 / 48.68
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 48 / 48.68
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 56 / 48.68
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 0 / 56.4
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 8 / 56.4
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 16 / 56.4
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 24 / 56.4
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 32 / 56.4
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 40 / 56.4
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 48 / 56.4
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 56 / 56.4
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 0 / 64.1
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 8 / 64.1
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 16 / 64.1
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 24 / 64.1
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 32 / 64.1
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 40 / 64.1
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 48 / 64.1
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 56 / 64.1
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 0 / 71.8
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 8 / 71.8
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 16 / 71.8
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 24 / 71.8
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 32 / 71.8
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 40 / 71.8
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 48 / 71.8
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 56 / 71.8
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 0 / 79.5
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 8 / 79.5
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 16 / 79.5
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 24 / 79.5
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 32 / 79.5
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 40 / 79.5
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 48 / 79.5
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 56 / 79.5
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 0 / 87.3
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 8 / 87.3
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 16 / 87.3
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 24 / 87.3
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 32 / 87.3
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 40 / 87.3
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 48 / 87.3
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 柱 56 / 87.3
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 019
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 020
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 021
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 021
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 021.001
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 门洞 021.002
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 021.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 022
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 022
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 022.001
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 门洞 022.002
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 022.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 023
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 024
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 024
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 024.001
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 门洞 024.002
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 024.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 原楼梯体量
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 原楼梯体量.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 025
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 026
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 026
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 026.001
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 门洞 026.002
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 026.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 原楼梯体量.002
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 027
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 027
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 027.001
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 门洞 027.002
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 027.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 028
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 029
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 030
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 031
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 031
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 031.001
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 门洞 031.002
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 031.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 032
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 032
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 032.001
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 门洞 032.002
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 032.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 032.003
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 032.004
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 门洞 032.005
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 032.002
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 033
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 卫生洁具
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 卫生洁具.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 卫生洁具.002
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 卫生洁具.003
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 卫生洁具.004
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 卫生洁具.005
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 卫生洁具.006
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 卫生洁具.007
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 卫生洁具.008
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 卫生洁具.009
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 卫生洁具.010
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 卫生洁具.011
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 卫生洁具.012
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 卫生洁具.013
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 卫生洁具.014
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 卫生洁具.015
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 卫生洁具.016
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 卫生洁具.017
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 洗手台
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 洗手台.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 电梯
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 电梯.001
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 034
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 034
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 034.001
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 门洞 034.002
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 034.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 035
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 原楼梯体量.003
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 036
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 037
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 038
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 038
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 038.001
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 门洞 038.002
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 038.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 039
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 039
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 039.001
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 门洞 039.002
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 039.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 039.003
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 039.004
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 门洞 039.005
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 039.002
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 040
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 卫生洁具.018
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 卫生洁具.019
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 卫生洁具.020
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 卫生洁具.021
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 卫生洁具.022
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 卫生洁具.023
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 卫生洁具.024
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 卫生洁具.025
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 卫生洁具.026
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 卫生洁具.027
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 卫生洁具.028
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 卫生洁具.029
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 卫生洁具.030
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 卫生洁具.031
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 卫生洁具.032
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 卫生洁具.033
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 卫生洁具.034
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 卫生洁具.035
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 洗手台.002
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 洗手台.003
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 电梯.002
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 电梯.003
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 041
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 041
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 041.001
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 门洞 041.002
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 041.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 原楼梯体量.004
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 042
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 043
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 044
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 044
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 044.001
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 门洞 044.002
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 044.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 原楼梯体量.005
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 045
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 046
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 地面
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 047
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 048
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 门洞 048
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 048.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 048.002
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 048.001
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 西侧木饰面与黄铜线条
+18:48:14 | INFO: Primitives created: 4
+18:48:14 | INFO: Extracting primitive: 地毯
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 老板桌 · 朝东
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 电脑与键盘
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 座椅.001
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.002
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 地毯.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 沙发
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 沙发.001
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 桌几
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 收纳柜
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 显示屏
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 茶桌
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.003
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.004
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.005
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.006
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.007
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.008
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 收纳柜.001
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 室内绿植
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 室内绿植.001
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 室内绿植.002
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 地面.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 049
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 050
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 门洞 050
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 050.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 050.002
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 050.001
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 051
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 桌几.001
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.009
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.001
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 座椅.010
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.002
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 座椅.011
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.003
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 座椅.012
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.004
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 收纳柜.002
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 收纳柜.003
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 保险柜
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 室内绿植.003
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 地面.002
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 054
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 055
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 056
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 056.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 056
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 056.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 056.002
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 056.002
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 056.003
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 桌几.002
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.005
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 座椅.013
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 座椅.014
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.015
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 收纳柜.004
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 室内绿植.004
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 沙发.002
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 桌几.003
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.016
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.017
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 地面.003
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 057
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 058
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 058.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 058
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 058.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 058.002
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 058.002
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 058.003
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 会议桌
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.018
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.019
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.020
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.021
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.022
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.023
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.024
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.025
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.026
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.027
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.028
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 座椅.029
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 显示屏.001
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 室内绿植.005
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 收纳柜.005
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 地面.004
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 墙 154
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 155
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 门洞 155
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 155.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 155.002
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 155.001
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 门洞 155.003
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 155.004
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门洞 155.005
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 墙 155.002
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 地毯.002
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 沙发.003
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 沙发.004
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 桌几.004
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 收纳柜.006
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 桌几.005
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.030
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 座椅.031
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 桌几.006
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.032
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 座椅.033
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 收纳柜.007
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 收纳柜.008
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 地材
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 共用隔墙
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 共用隔墙.001
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 共用隔墙.002
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 共用隔墙.003
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 走道侧隔墙
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 走道侧隔墙.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门框
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门框.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门框.002
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 地毯.003
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 沙发.005
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 沙发.006
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 桌几.007
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 沙发.007
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 收纳柜.009
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 显示屏.002
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 室内绿植.006
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 地材.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 地毯.004
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 地毯.005
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.034
+18:48:14 | INFO: Primitives created: 4
+18:48:14 | INFO: Extracting primitive: 座椅.035
+18:48:14 | INFO: Primitives created: 4
+18:48:14 | INFO: Extracting primitive: 木格栅形象墙
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 木格栅形象墙.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 室内绿植.007
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 室内绿植.008
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 沙发.008
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 地材.002
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 样衣挂架
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 样衣挂架.001
+18:48:14 | INFO: Primitives created: 8
+18:48:14 | INFO: Extracting primitive: 样衣挂架.002
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 样衣挂架.003
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 样衣挂架.004
+18:48:14 | INFO: Primitives created: 8
+18:48:14 | INFO: Extracting primitive: 样衣挂架.005
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 样衣挂架.006
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 样衣挂架.007
+18:48:14 | INFO: Primitives created: 8
+18:48:14 | INFO: Extracting primitive: 样衣挂架.008
+18:48:14 | INFO: Primitives created: 8
+18:48:14 | INFO: Extracting primitive: 陈列台
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 样衣挂架.009
+18:48:14 | INFO: Primitives created: 8
+18:48:14 | INFO: Extracting primitive: 陈列台.001
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 样衣挂架.010
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 陈列台.002
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 样衣挂架.011
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 陈列台.003
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 样衣挂架.012
+18:48:14 | INFO: Primitives created: 8
+18:48:14 | INFO: Extracting primitive: 陈列台.004
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 样衣挂架.013
+18:48:14 | INFO: Primitives created: 8
+18:48:14 | INFO: Extracting primitive: 陈列台.005
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 样衣挂架.014
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 地材.003
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 工位组 1
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 座椅.036
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.006
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.037
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.007
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.038
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.008
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.039
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.009
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.040
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.010
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.041
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.011
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.042
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.012
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.043
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.013
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.044
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.014
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.045
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.015
+18:48:14 | INFO: Primitives created: 8
+18:48:14 | INFO: Extracting primitive: 工位组 2
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 座椅.046
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.016
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.047
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.017
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.048
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.018
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.049
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.019
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.050
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.020
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.051
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.021
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.052
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.022
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.053
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.023
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.054
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.024
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.055
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.025
+18:48:14 | INFO: Primitives created: 8
+18:48:14 | INFO: Extracting primitive: 工位组 3
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 座椅.056
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.026
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.057
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.027
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.058
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.028
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.059
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.029
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.060
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.030
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.061
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.031
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.062
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.032
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.063
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.033
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.064
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.034
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.065
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.035
+18:48:14 | INFO: Primitives created: 8
+18:48:14 | INFO: Extracting primitive: 工位组 4
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 座椅.066
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.036
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.067
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.037
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.068
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.038
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.069
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.039
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.070
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.040
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.071
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.041
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.072
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.042
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.073
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.043
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.074
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.044
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.075
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.045
+18:48:14 | INFO: Primitives created: 8
+18:48:14 | INFO: Extracting primitive: 工位组 5
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 座椅.076
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.046
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.077
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.047
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.078
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.048
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.079
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.049
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.080
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.050
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.081
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.051
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.082
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.052
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.083
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.053
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.084
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.054
+18:48:14 | INFO: Primitives created: 7
+18:48:14 | INFO: Extracting primitive: 座椅.085
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.055
+18:48:14 | INFO: Primitives created: 8
+18:48:14 | INFO: Extracting primitive: 收纳柜.010
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 室内绿植.009
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 收纳柜.011
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 室内绿植.010
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 收纳柜.012
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 室内绿植.011
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 收纳柜.013
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 室内绿植.012
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 桌几.008
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.086
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.087
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.088
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.089
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 桌几.009
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.090
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.091
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.092
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.093
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 桌几.010
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.094
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.095
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.096
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.097
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 桌几.011
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.098
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.099
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.100
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.101
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 室内绿植.013
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 室内绿植.014
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 室内绿植.015
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 室内绿植.016
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 室内绿植.017
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 地材.004
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 共用隔墙.004
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 共用隔墙.005
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 走道侧隔墙.002
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 门框.003
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 门框.004
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门框.005
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 拍摄背景与地台
+18:48:14 | INFO: Primitives created: 4
+18:48:14 | INFO: Extracting primitive: 室内绿植.018
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 摄影支架
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 柔光箱
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 摄影支架.001
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 柔光箱.001
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 摄影支架.002
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 直播相机
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 直播中控台
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.102
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.056
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.057
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 样衣挂架.015
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 内侧吸音板
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 布景边框
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 地材.005
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 共用隔墙.006
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 走道侧隔墙.003
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 门框.006
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 门框.007
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门框.008
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 拍摄背景与地台.001
+18:48:14 | INFO: Primitives created: 4
+18:48:14 | INFO: Extracting primitive: 室内绿植.019
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 摄影支架.003
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 柔光箱.002
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 摄影支架.004
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 柔光箱.003
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 摄影支架.005
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 直播相机.001
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 直播中控台.001
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.103
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.058
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.059
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 样衣挂架.016
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 内侧吸音板.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 布景边框.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 地材.006
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 共用隔墙.007
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 走道侧隔墙.004
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 门框.009
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 门框.010
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门框.011
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 拍摄背景与地台.002
+18:48:14 | INFO: Primitives created: 4
+18:48:14 | INFO: Extracting primitive: 室内绿植.020
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 摄影支架.006
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 柔光箱.004
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 摄影支架.007
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 柔光箱.005
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 摄影支架.008
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 直播相机.002
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 直播中控台.002
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.104
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.060
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.061
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 样衣挂架.017
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 内侧吸音板.002
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 布景边框.002
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 地材.007
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 共用隔墙.008
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 走道侧隔墙.005
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 门框.012
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 门框.013
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门框.014
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 拍摄背景与地台.003
+18:48:14 | INFO: Primitives created: 4
+18:48:14 | INFO: Extracting primitive: 室内绿植.021
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 摄影支架.009
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 柔光箱.006
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 摄影支架.010
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 柔光箱.007
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 摄影支架.011
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 直播相机.003
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 直播中控台.003
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.105
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.062
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.063
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 样衣挂架.018
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 内侧吸音板.003
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 布景边框.003
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 地材.008
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 共用隔墙.009
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 共用隔墙.010
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 走道侧隔墙.006
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 门框.015
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 门框.016
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门框.017
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 拍摄背景与地台.004
+18:48:14 | INFO: Primitives created: 4
+18:48:14 | INFO: Extracting primitive: 室内绿植.022
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 摄影支架.012
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 柔光箱.008
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 摄影支架.013
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 柔光箱.009
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 摄影支架.014
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 直播相机.004
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 直播中控台.004
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.106
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.064
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.065
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 样衣挂架.019
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 内侧吸音板.004
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 布景边框.004
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 地材.009
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 共用隔墙.011
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 走道侧隔墙.007
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 门框.018
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 门框.019
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门框.020
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 拍摄背景与地台.005
+18:48:14 | INFO: Primitives created: 4
+18:48:14 | INFO: Extracting primitive: 室内绿植.023
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 摄影支架.015
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 柔光箱.010
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 摄影支架.016
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 柔光箱.011
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 摄影支架.017
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 直播相机.005
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 直播中控台.005
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.107
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.066
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.067
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 样衣挂架.020
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 内侧吸音板.005
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 布景边框.005
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 地材.010
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 共用隔墙.012
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 走道侧隔墙.008
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 门框.021
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 门框.022
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门框.023
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 拍摄背景与地台.006
+18:48:14 | INFO: Primitives created: 4
+18:48:14 | INFO: Extracting primitive: 室内绿植.024
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 摄影支架.018
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 柔光箱.012
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 摄影支架.019
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 柔光箱.013
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 摄影支架.020
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 直播相机.006
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 直播中控台.006
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.108
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.068
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.069
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 样衣挂架.021
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 内侧吸音板.006
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 布景边框.006
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 地材.011
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 走道侧隔墙.009
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 门框.024
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 门框.025
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门框.026
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 拍摄背景与地台.007
+18:48:14 | INFO: Primitives created: 4
+18:48:14 | INFO: Extracting primitive: 室内绿植.025
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 摄影支架.021
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 柔光箱.014
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 摄影支架.022
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 柔光箱.015
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 摄影支架.023
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 直播相机.007
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 直播中控台.007
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.109
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.070
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.071
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 样衣挂架.022
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 内侧吸音板.007
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 布景边框.007
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 地材.012
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 共用隔墙.013
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 共用隔墙.014
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 走道侧隔墙.010
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 门框.027
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 门框.028
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门框.029
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 拍摄背景与地台.008
+18:48:14 | INFO: Primitives created: 4
+18:48:14 | INFO: Extracting primitive: 室内绿植.026
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 摄影支架.024
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 柔光箱.016
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 摄影支架.025
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 柔光箱.017
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 摄影支架.026
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 直播相机.008
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 直播中控台.008
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.110
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.072
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.073
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 样衣挂架.023
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 内侧吸音板.008
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 布景边框.008
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 地材.013
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 共用隔墙.015
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 走道侧隔墙.011
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 门框.030
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 门框.031
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门框.032
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 拍摄背景与地台.009
+18:48:14 | INFO: Primitives created: 4
+18:48:14 | INFO: Extracting primitive: 室内绿植.027
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 摄影支架.027
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 柔光箱.018
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 摄影支架.028
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 柔光箱.019
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 摄影支架.029
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 直播相机.009
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 直播中控台.009
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.111
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.074
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.075
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 样衣挂架.024
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 内侧吸音板.009
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 布景边框.009
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 地材.014
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 共用隔墙.016
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 走道侧隔墙.012
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 门框.033
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 门框.034
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门框.035
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 拍摄背景与地台.010
+18:48:14 | INFO: Primitives created: 4
+18:48:14 | INFO: Extracting primitive: 室内绿植.028
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 摄影支架.030
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 柔光箱.020
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 摄影支架.031
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 柔光箱.021
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 摄影支架.032
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 直播相机.010
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 直播中控台.010
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.112
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.076
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.077
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 样衣挂架.025
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 内侧吸音板.010
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 布景边框.010
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 地材.015
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 共用隔墙.017
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 共用隔墙.018
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 走道侧隔墙.013
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 门框.036
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 门框.037
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门框.038
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 拍摄背景与地台.011
+18:48:14 | INFO: Primitives created: 4
+18:48:14 | INFO: Extracting primitive: 室内绿植.029
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 摄影支架.033
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 柔光箱.022
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 摄影支架.034
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 柔光箱.023
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 摄影支架.035
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 直播相机.011
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 直播中控台.011
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.113
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.078
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.079
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 样衣挂架.026
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 内侧吸音板.011
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 布景边框.011
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 地材.016
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 共用隔墙.019
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 走道侧隔墙.014
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 门框.039
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 门框.040
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门框.041
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 拍摄背景与地台.012
+18:48:14 | INFO: Primitives created: 4
+18:48:14 | INFO: Extracting primitive: 室内绿植.030
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 摄影支架.036
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 柔光箱.024
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 摄影支架.037
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 柔光箱.025
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 摄影支架.038
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 直播相机.012
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 直播中控台.012
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.114
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.080
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.081
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 样衣挂架.027
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 内侧吸音板.012
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 布景边框.012
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 地材.017
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 共用隔墙.020
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 走道侧隔墙.015
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 门框.042
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 门框.043
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门框.044
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 拍摄背景与地台.013
+18:48:14 | INFO: Primitives created: 4
+18:48:14 | INFO: Extracting primitive: 室内绿植.031
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 摄影支架.039
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 柔光箱.026
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 摄影支架.040
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 柔光箱.027
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 摄影支架.041
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 直播相机.013
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 直播中控台.013
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.115
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.082
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.083
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 样衣挂架.028
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 内侧吸音板.013
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 布景边框.013
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 地材.018
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 共用隔墙.021
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 走道侧隔墙.016
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 门框.045
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 门框.046
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 门框.047
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 拍摄背景与地台.014
+18:48:14 | INFO: Primitives created: 4
+18:48:14 | INFO: Extracting primitive: 室内绿植.032
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 摄影支架.042
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 柔光箱.028
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 摄影支架.043
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 柔光箱.029
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 摄影支架.044
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 直播相机.014
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 直播中控台.014
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 座椅.116
+18:48:14 | INFO: Primitives created: 2
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.084
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 电脑与键盘.085
+18:48:14 | INFO: Primitives created: 6
+18:48:14 | INFO: Extracting primitive: 样衣挂架.029
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 内侧吸音板.014
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 布景边框.014
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 地材.019
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 样衣挂架.030
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 样衣挂架.031
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 样衣挂架.032
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 样衣挂架.033
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 样衣挂架.034
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 服装货架
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 服装货架.001
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 服装货架.002
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 样衣挂架.035
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 服装货架.003
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 服装货架.004
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 服装货架.005
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 样衣挂架.036
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 服装货架.006
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 服装货架.007
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 服装货架.008
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 样衣挂架.037
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 样衣挂架.038
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 样衣挂架.039
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 样衣挂架.040
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 样衣挂架.041
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 样衣挂架.042
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 样衣挂架.043
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 样衣挂架.044
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 样衣挂架.045
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 服装货架.009
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 服装货架.010
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 服装货架.011
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 样衣挂架.046
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 服装货架.012
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 服装货架.013
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 服装货架.014
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 样衣挂架.047
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 服装货架.015
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 服装货架.016
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 服装货架.017
+18:48:14 | INFO: Primitives created: 5
+18:48:14 | INFO: Extracting primitive: 样衣挂架.048
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 样衣挂架.049
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 样衣挂架.050
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 样衣挂架.051
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 桌几.012
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 桌几.013
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 桌几.014
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 桌几.015
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 地面引导线
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 地面引导线.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 地面引导线.002
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 地面引导线.003
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 通道侧定位线
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 通道侧定位线.001
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 地材.020
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 梳妆台
+18:48:14 | INFO: Primitives created: 1
+18:48:14 | INFO: Extracting primitive: 座椅.117
+18:48:14 | INFO: Primitives created: 4
+18:48:14 | INFO: Extracting primitive: 座椅.118
+18:48:14 | INFO: Primitives created: 4
+18:48:14 | INFO: Extracting primitive: 座椅.119
+18:48:14 | INFO: Primitives created: 4
+18:48:14 | INFO: Extracting primitive: 座椅.120
+18:48:14 | INFO: Primitives created: 4
+18:48:14 | INFO: Extracting primitive: 座椅.121
+18:48:14 | INFO: Primitives created: 4
+18:48:14 | INFO: Extracting primitive: 座椅.122
+18:48:14 | INFO: Primitives created: 4
+18:48:14 | INFO: Extracting primitive: 样衣挂架.052
+18:48:14 | INFO: Primitives created: 8
+18:48:14 | INFO: Extracting primitive: 样衣挂架.053
+18:48:14 | INFO: Primitives created: 8
+18:48:14 | INFO: Extracting primitive: 可拉合更衣帘
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 可拉合更衣帘.001
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 可拉合更衣帘.002
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 可拉合更衣帘.003
+18:48:14 | INFO: Primitives created: 3
+18:48:14 | INFO: Extracting primitive: 样衣挂架.054
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Extracting primitive: 样衣挂架.055
+18:48:14 | INFO: Primitives created: 9
+18:48:14 | INFO: Finished glTF 2.0 export in 0.8697330951690674 s
+
+Exported 1.1849048137664795
