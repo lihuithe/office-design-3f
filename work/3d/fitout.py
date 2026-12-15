@@ -103,7 +103,7 @@ def decorate(data):
    r[2]='back'
    if c in ('olive','teal','graphite'):r[10]='felt'
   if g=='品牌前厅' and k=='o' and n=='地毯':r[5]-=.002
-  if g in ('员工休息区','茶水区') and n=='座椅' and w>.42:r[10]='felt'
+  if g=='员工休息区' and n=='座椅' and w>.42:r[10]='felt'
   if l=='c':r[10]='cement'
   if l=='p' and c in ('sand','oak','linen'):r[10]='planks'
   if l=='p' and g=='财务室':r[10]='carpet'
@@ -168,7 +168,7 @@ def decorate(data):
   line(g,x,y,3.91 if y<10 else 3.26,1.82,True,77,False)
  for x in [3,9,15,21,28,35,42,49]:line(g,x,8.64,3.89,3.8,False,96)
  # 管理区双层百叶和独立照明
- for x,X,g in [(0,8,'老板办公室'),(8,12,'财务室'),(12,16,'经理室 A'),(16,19.5,'经理室 B'),(19.5,24,'茶水区'),(34.25,40,'总经理室'),(40,48,'管理会议室')]:
+ for x,X,g in [(0,8,'老板办公室'),(8,16,'财务室'),(16,24,'经理室 A'),(34.25,40,'经理室 B'),(40,48,'管理会议室')]:
   y=-.4 if not x else .17
   for j in range(13):
    put(g,'北窗百叶','wall',(x+X)/2,y,4.16-j*.061,X-x-.42,.082,.016,'timber' if x==0 else 'steel')
@@ -185,7 +185,7 @@ def decorate(data):
  g='老板办公室'
  put(g,'金属日轮','wall',.319,2.31,3.565,.012,.4,.4,'brass','tx')
  for x,y in [(1.36,2.78),(35.36,2.46)]:
-  gg=g if x<8 else '总经理室'
+  gg=g if x<8 else '经理室 B'
   for dy in (-.29,.29):
    put(gg,'座椅扶手','decor',x,y+dy,1.965,.4,.077,.057,'hide')
   put(gg,'头枕','decor',x-.27,y,2.36,.14,.48,.22,'hide')
@@ -224,9 +224,10 @@ def decorate(data):
  put(g,'交单搁板','decor',10.95,6.34,2.21,1.54,.245,.06,'oak')
  for j in range(19):
   y=1.98+j*.141
-  put(g,'票据夹','decor',11.55,y,2.736,.32,.132,.38,'felt' if j%4 else 'cocoa')
-  put(g,'票据夹','decor',11.386,y,2.79,.01,.076,.121,'paper')
- for x in (8.85,10.27):
+  put(g,'票据夹','decor',15.55,y,2.736,.32,.132,.38,'felt' if j%4 else 'cocoa')
+  put(g,'票据夹','decor',15.386,y,2.79,.01,.076,.121,'paper')
+ line(g,13.32,3.3,3.7,2.79,False,86,False)
+ for x in (8.85,10.27,12.20,13.62):
   for y in (2.78,3.83):cup(g,x,y,1.95)
  g='管理会议室'
  line(g,44,3.7,3.61,4.67,False,164,False)
@@ -234,7 +235,7 @@ def decorate(data):
   for y in (3.18,4.22):cup(g,42.18+j*.93,y,1.96)
  rib(g,47.89,3.75,2.8,6.14,3.13,True,'walnut')
  put(g,'屏幕背板','wall',47.85,3.75,2.94,.049,3.16,1.73,'black')
- g='总经理室'
+ g='经理室 B'
  line(g,36.4,2.38,3.6,2.12,True,77);shade(g,36.48,5.71,3.53,.57)
  rib(g,34.36,2.57,2.8,4.38,3.13,True,'walnut')
  book(g,36.39,5.76,1.62)
@@ -319,16 +320,15 @@ def decorate(data):
     put(g,'支架锁扣','decor',x+dx,y+((3.68 if dx!=4 else 4.87)*(Y-y)/7.65),height,.094,.094,.074,'steel','o')
  # 两组同系列工作台。u 沿台面，v 从墙面指向使用者，北侧沿东墙安装。
  def counter(g,x,y,z,L,tea=False):
-  def xy(u,v):return (x-v,y+u) if tea else (x+u,y+v)
+  def xy(u,v):return (x+u,y+v)
   def part(n,u,v,t,w,d,h,c,k='b',layer='decor'):
-   if tea:w,d=d,w;k={'tx':'ty','ty':'tx'}.get(k,k)
    put(g,n,layer,*xy(u,v),z+t,w,d,h,c,k)
   mid=L/2
   part('台下柜',mid,.31,.48,L-.015,.59,.8,'night',layer='f')
   part('内收踢脚',mid,.29,.05,L-.08,.52,.1,'steel')
   part('浅色石英台面',mid,.34,.905,L+.04,.68,.05,'paper',layer='f')
   part('哑光陶砖背板',mid,.014,1.63,L,.035,1.40,'brick',layer='wall')
-  count=8 if tea else 6;step=L/count
+  count=6;step=L/count
   for j in range(count):
    u=(j+.5)*step
    part('柜门',u,.62,.478,step-.009,.03,.784,'teal')
@@ -338,23 +338,23 @@ def decorate(data):
     part('吊柜暗拉手',u,.352,1.64,step-.025,.012,.02,'espresso')
   part('木层板',mid,.157,1.63,L-4*step,.312,.05,'walnut')
   part('台面灯带',mid,.279,1.596,L-.044,.02,.015,'led',layer='light')
-  light(g,*xy(mid,.32),z+1.565,.05 if tea else L-.08,L-.08 if tea else .05,28)
+  light(g,*xy(mid,.32),z+1.565,L-.08,.05,28)
   for j in range(5):
    u=mid+(j-2)*.196
    part('陶罐',u,.178,1.753,.128,.128,.196,'paper' if j%2 else 'ink','o')
    part('陶罐盖',u,.178,1.864,.135,.135,.027,'oak','o')
-  su=.84
+  su=.52 if tea else .84
   part('不锈钢水槽',su,.386,.933,.67,.444,.009,'silver')
   part('水槽内胆',su,.386,.939,.601,.382,.006,'graphite')
   part('下水口',su,.386,.943,.084,.084,.004,'silver','o')
   part('龙头',su,.126,1.103,.04,.04,.346,'silver','o')
   part('龙头',su,.229,1.266,.04,.24,.04,'silver','ty')
   part('龙头',su,.338,1.232,.041,.041,.075,'silver','o')
-  vessel(g,*xy(.228,.25),z+.93,.82)
+  if not tea:vessel(g,*xy(.228,.25),z+.93,.82)
   if tea:
-   for u in (2.2,4.29):
-    n='咖啡机' if u<3 else '直饮机'
-    part(n,u,.262,1.22,.56,.44,.58,'steel' if u<3 else 'mist',layer='f')
+   for u in (1.32,2.22):
+    n='咖啡机' if u<2 else '直饮机'
+    part(n,u,.262,1.22,.56,.44,.58,'steel' if u<2 else 'mist',layer='f')
     part(n,u,.49,1.21,.48,.03,.502,'black')
     part(n,u,.564,1.399,.488,.156,.129,'silver')
     part(n,u,.646,1.4,.279,.014,.062,'ink')
@@ -362,8 +362,8 @@ def decorate(data):
     for a in (-.109,.109):
      part(n,u+a,.566,1.294,.056,.056,.102,'silver','o')
      cup(g,*xy(u+a,.583),z+.983)
-   for j in range(4):cup(g,*xy(3.14+.144*j,.31),z+.93)
-   vessel(g,*xy(L-.26,.33),z+.93,1.18)
+   for j in range(2):cup(g,*xy(1.77,.26+.18*j),z+.93)
+
   else:
    part('双区电热台',1.94,.38,.946,.692,.464,.028,'black',layer='f')
    for u in (1.775,2.105):
@@ -380,26 +380,21 @@ def decorate(data):
    for u in (-.71,-.298):
     part('双门冰箱',u,.698,.985,.404,.064,1.925,'silver',layer='f')
    for u in (-.55,-.46):part('冰箱把手',u,.756,1.178,.025,.054,.639,'steel')
- for g,x,cx in [('经理室 A',12,14.12),('经理室 B',16,17.87)]:
-  rib(g,x+.098,5.68,2.805,3.42,3.13,True,'walnut' if x==12 else 'oak')
-  put(g,'洗墙灯槽','light',x+.16,5.68,4.256,.05,3.34,.045,'glow')
-  light(g,x+.43,5.65,4.06,.096,3.21,62,True,(x+.15,5.65,2.57))
-  line(g,cx,2.24,3.64,2.18,False,83)
-  shade(g,x+1.79,5.77,3.55,.47,41)
-  book(g,cx-.78,2.21,1.95,2);cup(g,cx+.73,2.14,1.95)
-  vessel(g,x+.42,2.97,2.665,.98);book(g,x+.42,1.13,2.665,88)
-  cup(g,x+1.79,5.52,1.62);book(g,x+1.79,6.04,1.62,88)
- g='茶水区'
- counter(g,23.86,1.36,1.2,5.36,True)
- line(g,22.67,4.15,3.82,4.57,True,108)
- shade(g,21.28,1.82,3.44,.55,54)
- rib(g,19.632,4.2,2.8,2.18,3.11,True,'timber')
- cup(g,21.28,1.64,1.96);vessel(g,21.28,1.98,1.96,.64)
+ g='经理室 A'
+ rib(g,16.105,5.42,2.805,3.94,3.13,True,'walnut')
+ put(g,'洗墙灯槽','light',16.16,5.42,4.256,.05,3.91,.045,'glow')
+ light(g,16.43,5.42,4.06,.096,3.78,68,True,(16.15,5.42,2.57))
+ line(g,19.95,2.19,3.64,2.36,False,100)
+ shade(g,17.85,5.54,3.55,.56,54)
+ book(g,19.17,2.19,1.95,2);cup(g,20.68,2.09,1.95)
+ vessel(g,23.55,3.67,2.665,.98);book(g,23.55,1.63,2.665,88)
+ cup(g,17.85,5.29,1.62);book(g,17.85,5.81,1.62,88)
+ put(g,'会客地毯','f',18.04,5.54,1.21,3.65,3.54,.018,'rug')
  g='员工休息区'
  counter(g,11.65,79.62,0,4.05)
- # 原折角拆除后，墙面装饰移到两个门洞之间。卡座贴东侧直墙，门前保持通透。
- put(g,'哑光陶砖背景墙','wall',19.57,79.599,1.76,2.85,.055,3.5,'brick')
- for x in (18.99,20.15):art(g,x,79.663,1.72,.89,1.31)
+ # 北墙两扇门之间布置独立的茶水台，与热餐台分流。
+ counter(g,18.23,79.62,0,2.68,True)
+ line(g,19.57,80.72,3.06,2.52,False,78)
  put(g,'软包卡座底架','f',23.55,81.26,.18,.634,2.34,.34,'walnut')
  put(g,'卡座木台面','f',23.535,81.26,.365,.68,2.38,.052,'oak')
  for y in (80.50,81.14,81.78):

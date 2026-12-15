@@ -12,7 +12,7 @@
 
 ## 分区直达
 
-在漫游页网址结尾加上 `#manager`、`#managerB`、`#tea`、`#lounge`、`#dining`、`#studio` 或 `#water`，可分别从经理室 A、经理室 B、茶水区、员工休息区、用餐区、拍摄间或湿景位进入。网页与整层模型都读取 `data.json` 中的房间边界与排水坐标。
+在漫游页网址结尾加上 `#manager`、`#managerB`、`#tea`、`#lounge`、`#dining`、`#studio` 或 `#water`，可分别从经理室 A、经理室 B、员工茶水台、员工休息区、用餐区、拍摄间或湿景位进入。网页与整层模型都读取 `data.json` 中的房间边界与排水坐标。
 
 ## 本机手机预览
 

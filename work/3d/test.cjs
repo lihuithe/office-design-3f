@@ -23,7 +23,7 @@ try{
    await p.click('#overhead');await p.click('#overhead')
   }
   if(i>=9){
-   assert.equal(await p.locator('#spot').innerText(),['南侧布局','拍摄间','湿景位与排水','经理室 A','经理室 B','茶水区','员工休息区','员工用餐区'][i-9])
+   assert.equal(await p.locator('#spot').innerText(),['南侧布局','拍摄间','湿景位与排水','经理室 A','经理室 B','员工茶水台','员工休息区','员工用餐区'][i-9])
    await p.screenshot({path:['south','shoot','wet','manager','managerb','pantry','lounge','dining'][i-9]+'.png'})
   }
   console.log(i,await p.locator('#spot').innerText(),await p.locator('.marker:visible').count())

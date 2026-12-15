@@ -245,7 +245,7 @@ function roomPanel(){
   const item=(spot,number=false)=>'<button data-id="'+spots.indexOf(spot)+'" '+(spot===current?'aria-current="location"':'')+'>'+
       (number?spot.name.slice(-2):'<img alt="" src="'+img(spot.index,2)+'"><span>'+spot.name+'</span>')+'</button>'
   let contents='<p>点房间直接进入，或在平面图上选点步行。</p><button id="albumLink">'+icon('photo')+'室内效果图 · '+A.album.length+' 张</button>'
-  for(const [title,ids] of [['接待与展示',[16,3,4,5]],['管理与办公',[0,1,11,32,12,6,15,2]],['直播与仓储',[14,7,8]],['南侧配套',[9,13,10,31]]]){
+  for(const [title,ids] of [['接待与展示',[16,3,4,5]],['管理与办公',[0,1,11,12,6,2]],['直播与仓储',[14,7,8]],['南侧配套',[9,13,10,15,31]]]){
     contents+='<h3>'+title+'</h3><div class="grid">'+ids.map(i=>item(spots[i])).join('')+'</div>'
   }
   contents+='<h3>全部直播间</h3><div class="numbers">'+spots.filter(s=>s.index===7).map(s=>item(s,true)).join('')+'</div>'
@@ -365,7 +365,7 @@ canvas.addEventListener('webglcontextrestored',()=>location.reload())
 async function init(){
   scene=await createScene(canvas,D,A)
   for(const key of Object.keys(A))if(key!=='album')delete A[key]
-  const anchors={office:0,finance:1,work:2,lobby:3,show:4,studio:9,water:13,manager:11,managerA:11,managerB:32,tea:15,lounge:10,dining:31}
+  const anchors={office:0,finance:1,work:2,lobby:3,show:4,studio:9,water:13,manager:11,managerA:11,managerB:12,tea:15,lounge:10,dining:31}
   const key=location.hash.slice(1),initial=Object.prototype.hasOwnProperty.call(anchors,key)?anchors[key]:14
   reset(spots[initial]);scene.resize();render()
   $('loading').hidden=true

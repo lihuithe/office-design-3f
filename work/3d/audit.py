@@ -31,7 +31,7 @@ print('撞墙',len(issues),sorted(issues)[:25])
 
 # 两处卫生间改用，楼梯和电梯边界保留。
 rooms={r['n']:r for r in D['rooms']}
-areas={'拍摄间':187.2,'员工休息区':105.3,'经理室 A':30.4,'经理室 B':26.6,'茶水区':34.2}
+areas={'拍摄间':187.2,'员工休息区':105.3,'财务室':60.8,'经理室 A':60.8,'经理室 B':43.7}
 for g,area in areas.items():
  r=rooms[g]
  assert r['area']==area==round(sum((X-x)*(Y-y) for x,y,X,Y in [r['a']]+([r['annex']] if 'annex' in r else [])),2)
@@ -43,12 +43,17 @@ for g in ('老板办公室','财务室','经理室 A','经理室 B'):
  assert rooms[g]['a'][3]==7.6
  assert any(w[1]==w[3]==7.6 and w[4] and w[-1]==g for w in D['walls'])
 assert any(w[:4]==[16,0,16,7.6] and not w[4] for w in D['walls'])
+assert not any(w[0]==w[2] in (12,19.5) and w[1]<7.6 for w in D['walls'])
+assert not any(n in rooms for n in ('总经理室','茶水区'))
+assert [rooms[g]['a'] for g in ('财务室','经理室 A','经理室 B')]==[[8,0,16,7.6],[16,0,24,7.6],[34.25,0,40,7.6]]
+for name in ('咖啡机','直饮机'):
+ assert any(r[0]=='员工休息区' and D['objects'][r[11]]==name for r in D['S'])
 assert [t[:2] for t in D['tags'] if t[2]=='卫生间']==[[45,13.91]]
 assert not any('更衣' in g for g in rooms)
 assert any(w[:4]==[48,79.5,48,87.3] and '梯厅' in w[-1] for w in D['walls'])
 assert not any(r[0]=='拍摄间' and r[1]=='f' for r in D['S'])
 assert len({r[11] for r in D['S'] if r[0]=='员工休息区' and D['objects'][r[11]]=='座椅'})==12
-for a in [(8.2,79.8,10.35,87.0),(19.8,79.8,23.1,83.35),(24.2,79.8,47.6,86.8),(19.65,.25,23,7.32)]:
+for a in [(8.2,79.8,10.35,87.0),(19.8,80.45,23.1,83.35),(24.2,79.8,47.6,86.8),(19.65,.25,23,7.32)]:
  assert not any(r[1] in (('w','door') if a[-1]<10 else ('f','w','door')) and hit(bbox(r),a) for r in D['S']),a
 for x in (16.99,36.74):
  assert not any(r[1]=='f' and hit(bbox(r),(x-.6,85.8,x+.6,87.19)) for r in D['S'])

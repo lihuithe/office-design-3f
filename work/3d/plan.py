@@ -1,5 +1,10 @@
 import json,math,collections
 D=json.load(open('parts.json'))
+# 保留原会议室西侧房间的全部构件、开口和面积，仅统一名称。
+for row in D['S']+D['walls']+D['tags']:
+ if '总经理室' in row:row[row.index('总经理室')]='经理室 B'
+for u in D['rooms']:
+ if u['n']=='总经理室':u['n']='经理室 B'
 S=[];walls=[];rooms=[];tags=[];obj=[];desks=[];studios=[]
 def idd(n):
  obj.append(n);return len(obj)-1
@@ -55,7 +60,7 @@ def cut(g,x,y,X,Y,door=None,kind='studio',width=None,base=0):
  if kind=='studio':
   block(v+.28,q-.28,1.29,.39,'ink','door',.074)
   block(door-.244,door+.244,2.54,.095,'rust','w',.063,.11 if x<28 else -.11)
-def keep(g):return g.startswith('原建') or g in ['老板办公室','财务室','总经理室','管理会议室']
+def keep(g):return g.startswith('原建') or g in ['老板办公室','财务室','经理室 B','管理会议室']
 mapid={}
 for g,l,k,x,y,z,w,d,h,r,c,i in D['S']:
  if not keep(g):continue
@@ -63,57 +68,59 @@ for g,l,k,x,y,z,w,d,h,r,c,i in D['S']:
  # 东南原卫生间整块并入拍摄间，保留北墙入口、东侧梯厅外墙。
  if i==191 or 196<=i<=212:continue
  if g=='原建 · 东南梯厅与卫生间':g='拍摄间' if 193<=i<=195 else '原建 · 东南梯厅'
- # 北侧保留 19.5、24 轴线处的外围墙及楼梯，去掉两道内部隔墙与洁具。
+ # 取消 12 与 19.5 轴的旧分隔，保留 24 轴楼梯墙。账册柜沿新东墙布置。
+ if i in (139,258,259):continue
+ if i==147:x=28;w=8
+ if i==274:x+=4
  if 141<=i<=146 or (i==151 and l=='f' and 19.5<x<24):continue
- if g=='原建 · 北侧楼梯与卫生间':g='原建 · 北侧楼梯与茶水区'
+ if g=='原建 · 北侧楼梯与卫生间':g='原建 · 北侧楼梯'
  if i not in mapid:mapid[i]=idd(D['objects'][i])
- el=1.2 if g in ['老板办公室','财务室','总经理室','管理会议室','原建 · 北侧楼梯与茶水区'] or i==3 or ('外围护' in g and y<10) else 0
+ el=1.2 if g in ['老板办公室','财务室','经理室 B','管理会议室','原建 · 北侧楼梯'] or i==3 or ('外围护' in g and y<10) else 0
  add(g,l,k,x,y,z,w,d,h,r,c,mapid[i],el)
 for w in D['walls']:
+ if w[:4] in ([12,0,12,7.6],[19.5,0,19.5,7.6]):continue
+ if w[:4]==[21,7.6,32,7.6]:w=[24]+w[1:]
  if w[-1]=='原建 · 北侧楼梯与卫生间':
   if w[:4] in ([19.5,3.68,24,3.68],[21,3.68,21,7.6]):continue
-  w=w[:-1]+['原建 · 北侧楼梯与茶水区']
+  w=w[:-1]+['原建 · 北侧楼梯']
  if w[-1]=='原建 · 东南梯厅与卫生间':
   if w[:4] in ([42,79.5,42,87.3],[42,82.5,48,82.5],[45,87.3,45,82.5]):continue
   if w[:4]==[42,79.5,48,79.5]:walls.append(w[:-1]+['拍摄间']);continue
   w=w[:-1]+['原建 · 东南梯厅']
  if keep(w[-1]):walls.append(w)
 for t in D['tags']:
+ if t[2]=='财务室':continue
  if t[2]=='卫生间' and ((19.5<t[0]<24 and t[1]<7.6) or (42<t[0]<48 and t[1]>79.5)):continue
- if t[4] in ['base','lift'] or t[2] in ['老板办公室','财务室','总经理室','管理会议室']:
+ if t[4] in ['base','lift'] or t[2] in ['老板办公室','财务室','经理室 B','管理会议室']:
   if t[2]=='管理会议室':t[2]='会议室'
   tags.append(t)
 for u in D['rooms']:
- if keep(u['n']):rooms.append(u)
-# 管理区在 +1.20 m 高台。财务室东墙、楼梯西墙及原通道均保留。
+ if keep(u['n']) and u['n']!='财务室':rooms.append(u)
+# 管理区在 +1.20 m 高台。老板室、财务室和经理室 A 的走廊侧墙面齐平。
 def north_room(g,x,X,Y,col):
  rooms.append(dict(n=g,a=[x,0,X,Y],area=round((X-x)*Y,2),c=col,t='office',z=1.2))
  tags.append([(x+X)/2,Y/2,g,'%g ㎡'%rooms[-1]['area'],'office',1.2])
  add(g,'p','b',(x+X)/2,Y/2,1.185,X-x-.02,Y-.02,.03,0,col,idd('地材'),1.2)
-# 分隔墙中心对准现有的 16 m 柱列。两樘门均直接开向 7.60 m 处的走道。
-for g,x,X,door in [('经理室 A',12,16,14.95),('经理室 B',16,19.5,18.41)]:
- north_room(g,x,X,7.6,'oak')
- cut(g,x,7.6,X,7.6,door,'glass',1.16,1.2)
- if x==12:cut(g,16,0,16,7.6,kind='solid',base=1.2)
- cx=(x+X)/2+.12
- copy(range(297,302),g,(36.4,2.42),(cx,2.24),90)
- copy([302],g,(39.59,2.67),(x+.403,2.16),180)
- copy([303],g,(34.95,.56),(X-.61,.78))
- copy([304,305],g,(36.43,6.89),(x+.619,5.77),90)
- # 东间采用同一套家具，沙发布面换为深色。
- if x==16:
-  for r in S:
-   if r[0]==g and obj[r[11]]=='沙发' and r[10]=='sage':r[10]='felt'
-g='茶水区'
-north_room(g,19.5,24,7.6,'tile')
-# 原入口保持敞开，咖啡台靠东墙，窗边小桌避开取水动线。
-first=len(S)
-copy(range(1055,1058),g,(39.34,81.76),(21.28,1.82),90)
-for r in S[first:]:
- if r[0]==g and r[1]=='f' and r[12]==0:r[5]=round(r[5]+1.2,5);r[12]=1.2
-copy([289],g,(18.76,6.85),(20.04,4.15))
+# 财务室沿用原有的单一入口、交单屏风和保险柜，新增一组四人桌。
+g='财务室'
+north_room(g,8,16,7.6,'mist')
+cut(g,12,7.6,16,7.6,kind='solid',base=1.2)
+cut(g,16,0,16,7.6,kind='solid',base=1.2)
+copy(range(264,273),g,(9.97,3.29),(13.32,3.29))
+copy([273],g,(9.25,7.23),(14.73,7.23))
+copy([276],g,(8.65,.58),(15.36,.68))
+# 北窗前办公，西南侧会客，进门至办公桌保留连续通道。
+g='经理室 A'
+north_room(g,16,24,7.6,'oak')
+cut(g,16,7.6,24,7.6,22.46,'glass',1.32,1.2)
+copy(range(297,302),g,(36.4,2.42),(19.95,2.19),90)
+copy([302],g,(39.59,2.67),(23.55,2.66))
+copy([303],g,(34.95,.56),(16.78,.82))
+copy([304,305],g,(36.43,6.89),(16.68,5.54),90)
+copy([306,307],g,(36.43,6.89),(17.13,5.54),90)
+copy([289],g,(18.76,6.85),(23.26,6.70))
 for v in S:
- if v[0] in ('经理室 A','经理室 B','茶水区'):v[12]=1.2
+ if v[0] in ('财务室','经理室 A'):v[12]=1.2
  if v[11]==mapid.get(3) and v[6]>10:v[3]=16.82;v[6]=30.35
 i=idd('错层栏杆末端')
 for x in [27.16,28.7,30.24,31.9]:add('原建 · 楼板','rail','b',x,10,1.75,.062,.062,1.1,0,'steel',i,1.2)
@@ -195,12 +202,13 @@ for x in [46.12,9.88]:
  for y,Y in [(25.6,46.9),(53.6,75.38)]:b('连续通道','r',x,(y+Y)/2,-.043,.045,Y-y,.005,'timber',i)
 # 南侧两间矩形空间沿 24 m 轴线分隔。休息区向西延伸 1.5 m，08 号直播间门前保留 2.5 m 轴线通道。
 g='员工休息区'
-room(g,10.5,79.5,24,87.3,'linen','rest',sub='105.3 ㎡ · 休息用餐',pos=(13.7,83.85))
+room(g,10.5,79.5,24,87.3,'linen','rest',sub='105.3 ㎡ · 茶水用餐',pos=(13.7,83.85))
 cut(g,10.5,79.5,10.5,87.3,kind='solid')
 cut(g,10.5,79.5,20,79.5,17.34,'solid',1.52)
 cut(g,20,79.5,24,79.5,21.86,'solid',1.6)
 copy(range(1050,1054),g,(35.52,83.48),(13.92,84.19))
 copy([1054],g,(41.51,83.74),(10.98,84.11),180)
+tags.append([19.55,80.39,'茶水台','咖啡 · 直饮','prep',0])
 tags.append([20.38,84.99,'员工用餐区','12 席 · 双微波炉','prep',0])
 # 餐桌和椅子使用配套木色，南窗救援口留空。
 for x,n in [(18.97,4),(22.62,2)]:

@@ -13,10 +13,10 @@ for n in range(1,16):
  assert len([o for o in coll.objects if '柔光箱' in o.name])==2
 assert len([o for o in B.data.collections['运营办公区'].objects if '电脑与键盘' in o.name])==50
 assert '员工休息室' not in B.data.collections
-assert all(n in B.data.collections for n in ['员工休息区','经理室 A','经理室 B','茶水区','拍摄间'])
+assert all(n in B.data.collections for n in ['员工休息区','经理室 A','经理室 B','财务室','拍摄间'])
 def check_shoot(objects):
  assert not any('化妆与更衣' in ob.name for ob in objects)
- for label in ['员工休息区 · 卡座坐垫','员工休息区 · 微波炉','茶水区 · 咖啡机','经理室 A · 桌几','经理室 B · 桌几']:
+ for label in ['员工休息区 · 卡座坐垫','员工休息区 · 微波炉','员工休息区 · 咖啡机','员工休息区 · 直饮机','经理室 A · 桌几','经理室 B · 桌几']:
   assert any(ob.name.startswith(label) for ob in objects),label
  space=[o for o in objects if o.name.startswith('拍摄间 · ')]
  assert not any(o.get('category')=='f' for o in space)

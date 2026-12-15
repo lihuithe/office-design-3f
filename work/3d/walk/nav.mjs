@@ -114,9 +114,6 @@ export function destinations(D,nav){
   const meal=D.angles.findIndex(([name])=>name.includes('餐桌与卡座'))
   const [,eye,aim]=D.angles[meal]
   list.push({name:'员工用餐区',eye:eye.slice(0,2),aim:aim.slice(0,2),tilt:-.1,index:D.shots.length+meal})
-  const second=D.angles.findIndex(([name])=>name==='经理室 B')
-  const [name,entry,look]=D.angles[second]
-  list.push({name,eye:entry.slice(0,2),aim:look.slice(0,2),tilt:-.09,index:D.shots.length+second})
   for(const spot of list){
     const [x,y]=spot.eye
     spot.at=nav.nearest([x,y])
