@@ -1,13 +1,74 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>1 号厂房 · 三层服装直播基地</title>
 <style>
-*{box-sizing:border-box}body{margin:0;height:100vh;height:100dvh;display:flex;background:#eaece7;color:#173d35;font:14px -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}aside{width:251px;display:flex;flex-direction:column;padding:27px 19px 18px;background:#fcfbf7;z-index:5;overflow:auto;border-right:1px solid #d7ddd5}header{display:flex;align-items:center;gap:13px;margin:0 6px}header mark{color:#fff;background:#164d43;font-weight:600;font-size:21px;display:grid;place-items:center;width:44px;height:48px;border-radius:3px}h1{font-size:19px;letter-spacing:.01em;line-height:1.6;margin:0}header small,.hint{font-size:12px;color:#667c71;letter-spacing:.04em}.divider{color:#84938b;border-top:1px solid #dae0d9;margin:26px 6px 11px;padding-top:16px;font-size:12px}#choices{display:grid;gap:4px}#choices button{text-align:left;white-space:nowrap;border-radius:4px;padding:11px 10px}#choices b{font-size:12px;margin-right:14px;color:#8e9f94;font-weight:500;font-variant-numeric:tabular-nums}#choices button:hover,.group button:hover{background:#e9eee7}#choices button.active{background:#164d43;color:white}#choices .active b{color:#a3c8ba}.group button{width:100%;display:flex;justify-content:space-between;align-items:center;padding:9px;border-radius:4px;font-size:13px}.group button:after{content:"";background:#a8b3aa;width:25px;height:14px;border-radius:15px;background-image:radial-gradient(circle at 7px,#fff 4.9px,transparent 5px)}.group button[aria-pressed=true]:after{background-color:#197361;background-image:radial-gradient(circle at 18px,#fff 4.9px,transparent 5px)}.hint{margin:auto 6px 0;padding-top:22px;line-height:1.85;letter-spacing:0}#stage{flex:1;position:relative;overflow:hidden;min-width:0;background:radial-gradient(ellipse,#fbfaf5,#e6e9e3)}canvas{display:block;touch-action:none}#pins{position:absolute;inset:0;pointer-events:none}.marker{position:absolute;transform:translate(-50%,-50%);text-align:center;color:#153c33;font-weight:550;padding:4px 7px;line-height:1.4;font-size:12px;white-space:nowrap;border-radius:4px;background:#fffffff0;box-shadow:0 1px 4px #172b2824;pointer-events:auto}.marker:hover{outline:2px solid #206d5e;z-index:6}.marker small{display:block;font-weight:400;font-size:10.5px;opacity:.88}.marker.live{background:#815537ed;color:white}.marker.lift{background:#bc6139;color:white}.marker.work,.marker.office{background:#195d50ee;color:white}.marker.store{background:#354e5cec;color:white}.marker.base{color:#55615a}.wide small,.mid small{display:none}.wide .marker{font-size:11px;padding:3px 5px}.wide .live,.mid .live{font-size:11px;min-width:24px;padding:4px}.marker[hidden],[hidden]{display:none!important}.title{position:absolute;top:25px;left:28px;pointer-events:none;text-shadow:0 1px 2px #fff,0 0 5px white}#spot{font-size:21px;font-weight:650}#caption{margin-top:5px;color:#49675b;font-size:13px}.tools{border-radius:6px;box-shadow:0 3px 12px #203a3117;background:#fcfbf7ec;display:grid;position:absolute;right:20px;bottom:24px}.tools button{width:44px;height:43px;font-size:22px}.tools #home{font-size:13px}.tools button:hover{background:#dfece6}#north{position:absolute;top:22px;right:25px;font-weight:bold;display:grid;place-items:center;gap:4px}#north:after{content:"";width:22px;height:30px;clip-path:polygon(50% 0,100% 100%,50% 78%,0 100%);background:linear-gradient(90deg,#184b41 50%,#849e94 50%)}footer{bottom:22px;left:25px;position:absolute;pointer-events:none;font-size:12px}#bar{height:6px;border:1px solid #164d43;border-top:0;margin-top:4px}#loading{position:absolute;inset:0;display:grid;place-items:center;background:#f7f6f0;z-index:10;overflow:auto;text-align:center}#loading img{width:96%;max-height:85vh;object-fit:contain}
+*{box-sizing:border-box}body{margin:0;height:100vh;height:100dvh;display:flex;background:#eaece7;color:#173d35;font:14px -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}aside{width:251px;display:flex;flex-direction:column;padding:27px 19px 18px;background:#fcfbf7;z-index:5;overflow:auto;border-right:1px solid #d7ddd5}header{display:flex;align-items:center;gap:13px;margin:0 6px}header mark{color:#fff;background:#164d43;font-weight:600;font-size:21px;display:grid;place-items:center;width:44px;height:48px;border-radius:3px}h1{font-size:19px;letter-spacing:.01em;line-height:1.6;margin:0}header small,.hint{font-size:12px;color:#667c71;letter-spacing:.04em}.divider{color:#84938b;border-top:1px solid #dae0d9;margin:26px 6px 11px;padding-top:16px;font-size:12px}#choices{display:grid;gap:4px}#choices button{text-align:left;white-space:nowrap;border-radius:4px;padding:11px 10px}#choices b{font-size:12px;margin-right:14px;color:#8e9f94;font-weight:500;font-variant-numeric:tabular-nums}#choices button:hover,.group button:hover{background:#e9eee7}#choices button.active{background:#164d43;color:white}#choices .active b{color:#a3c8ba}.group button{width:100%;display:flex;justify-content:space-between;align-items:center;padding:9px;border-radius:4px;font-size:13px}.group button:after{content:"";background:#a8b3aa;width:25px;height:14px;border-radius:15px;background-image:radial-gradient(circle at 7px,#fff 4.9px,transparent 5px)}.group button[aria-pressed=true]:after{background-color:#197361;background-image:radial-gradient(circle at 18px,#fff 4.9px,transparent 5px)}.hint{margin:auto 6px 0;padding-top:22px;line-height:1.85;letter-spacing:0}#stage{flex:1;position:relative;overflow:hidden;min-width:0;background:radial-gradient(ellipse,#fbfaf5,#e6e9e3)}canvas{display:block;touch-action:none}#pins{position:absolute;inset:0;pointer-events:none}.marker{position:absolute;transform:translate(-50%,-50%);text-align:center;color:#153c33;font-weight:550;padding:4px 7px;line-height:1.4;font-size:12px;white-space:nowrap;border-radius:4px;background:#fffffff0;box-shadow:0 1px 4px #172b2824;pointer-events:auto}.marker:hover{outline:2px solid #206d5e;z-index:6}.marker small{display:block;font-weight:400;font-size:10.5px;opacity:.88}.marker.live{background:#815537ed;color:white}.marker.lift{background:#bc6139;color:white}.marker.work,.marker.office{background:#195d50ee;color:white}.marker.shoot{background:#195d50ee;color:white}.marker.wet,.marker.store{background:#354e5cec;color:white}.marker.base{color:#55615a}.wide small,.mid small{display:none}.wide .marker{font-size:11px;padding:3px 5px}.wide .live,.mid .live{font-size:11px;min-width:24px;padding:4px}.marker[hidden],[hidden]{display:none!important}.title{position:absolute;top:25px;left:28px;pointer-events:none;text-shadow:0 1px 2px #fff,0 0 5px white}#spot{font-size:21px;font-weight:650}#caption{margin-top:5px;color:#49675b;font-size:13px}.tools{border-radius:6px;box-shadow:0 3px 12px #203a3117;background:#fcfbf7ec;display:grid;position:absolute;right:20px;bottom:24px}.tools button{width:44px;height:43px;font-size:22px}.tools #home{font-size:13px}.tools button:hover{background:#dfece6}#north{position:absolute;top:22px;right:25px;font-weight:bold;display:grid;place-items:center;gap:4px}#north:after{content:"";width:22px;height:30px;clip-path:polygon(50% 0,100% 100%,50% 78%,0 100%);background:linear-gradient(90deg,#184b41 50%,#849e94 50%)}footer{bottom:22px;left:25px;position:absolute;pointer-events:none;font-size:12px}#bar{height:6px;border:1px solid #164d43;border-top:0;margin-top:4px}#loading{position:absolute;inset:0;display:grid;place-items:center;background:#f7f6f0;z-index:10;overflow:auto;text-align:center}#loading img{width:96%;max-height:85vh;object-fit:contain}
 @media(max-height:780px) and (min-width:761px){aside{padding-top:16px}.divider{margin:15px 6px 8px;padding-top:10px}#choices button{padding:8px}.hint{padding-top:13px}.group button{padding:7px}}
-@media(max-width:760px){body{flex-direction:column}aside{width:100%;padding:8px 10px;flex-shrink:0;overflow:hidden}header{margin:0 4px}header mark{font-size:14px;width:34px;height:30px}header h1{font-size:16px}header small,.divider,.hint{display:none}#choices{display:flex;overflow:auto;margin-top:6px}#choices button{padding:8px 10px;font-size:13px}#choices b{display:none}.group{display:flex}.group button{justify-content:center;gap:5px;font-size:12px;padding:9px 0 1px}#spot{font-size:14px}#caption{font-size:10px}.title{top:10px;left:10px}#north{top:9px;right:9px;font-size:12px}.tools{right:9px;bottom:9px}.tools button{width:37px;height:37px;padding:0;white-space:nowrap}footer{left:13px;bottom:11px}.wide .marker{font-size:9px;padding:2px 3px}}
+@media(max-width:760px){body{flex-direction:column}aside{width:100%;padding:8px 10px;flex-shrink:0;overflow:hidden}header{margin:0 4px}header mark{font-size:14px;width:34px;height:30px}header h1{font-size:16px}header small,.divider,.hint{display:none}#choices{display:flex;overflow:auto;margin-top:6px}#choices button{padding:8px 10px;font-size:13px}#choices b{display:none}.group{display:flex}.group button{justify-content:center;gap:5px;font-size:12px;padding:9px 0 1px}#spot{font-size:14px}#caption{max-width:calc(100vw - 70px);line-height:1.55}#caption{font-size:10px}.title{top:10px;left:10px}#north{top:14px;right:19px;font-size:12px}.tools{right:9px;bottom:9px}.tools button{width:37px;height:37px;padding:0;white-space:nowrap}footer{left:13px;bottom:11px}.wide .marker{font-size:9px;padding:2px 3px}}
+#galleryBtn,#locationBtn,.photoLink{border:1px solid #cedbd2;text-align:left;font-weight:550;padding:11px 12px;border-radius:4px;background:#edf2eb;color:#164d43}
+#galleryBtn{background:#174e44;color:#fff;border-color:transparent}
+#galleryBtn:after,#locationBtn:after,.photoLink:after{content:'↗';float:right;margin-left:10px}
+.actions{display:grid;gap:6px;margin:18px 0 -9px}
+.marker.reason{outline:1px solid #f1dbc0}.marker.reason small{color:#ffedc9}.marker.reason[data-chosen=true]{background:#99532f}
+#notes{width:clamp(280px,24vw,366px);background:#fcfbf7;overflow:auto;padding:24px 21px;border-left:1px solid #dadfd7;box-sizing:border-box;line-height:1.75}
+.noteHead,.pictureHead,.picturesNav{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.noteHead{font-size:12px;letter-spacing:.08em;color:#60786a}
+.close{font-size:23px;line-height:1;width:32px;height:32px}
+#noteTabs{display:flex;margin:13px 0 20px;border-bottom:1px solid #d4ded4;gap:22px}
+#noteTabs button{font-size:16px;padding:6px 0 10px;font-weight:600}
+#noteTabs button[aria-pressed=true]{border-bottom:3px solid #174e44}
+#noteContent h2{font-size:20px;line-height:1.5;margin:0 0 5px}
+#noteContent h3{font-size:14px;margin:16px 0 3px;color:#98502c}
+#noteContent p{margin:0;color:#34544c;font-size:13px}
+#noteContent small{font-size:12px;color:#627970}
+#noteContent img{width:100%;border-radius:4px;display:block}
+.photoLink{margin:14px 0 0;padding:0 0 8px;width:100%;overflow:hidden}
+.photoLink span{display:inline-block;padding:8px 10px 0}.photoLink:after{margin:7px 10px 0 0}
+.noteFoot{font-size:11px;color:#668178;margin-top:14px;border-top:1px solid #d4ded4;padding-top:12px}
+#gallery{width:min(96vw,1600px);height:94dvh;max-width:none;max-height:none;border:none;border-radius:9px;padding:18px 24px;background:#faf9f4;color:#173d35}
+#gallery[open]{display:flex;flex-direction:column;gap:11px}
+#gallery::backdrop{background:#0c1d1bc9}
+#photo{min-height:0;flex:1;width:100%;object-fit:contain;background:#1b2221}
+#photos{display:flex;gap:8px;overflow:auto;padding-bottom:3px;flex-shrink:0}
+#photos button{font-size:12px;white-space:normal;line-height:1.45;flex:0 0 auto;max-width:130px;vertical-align:top;display:flex;flex-direction:column;align-items:center;padding:4px 6px;border-radius:3px}
+#photos img{width:86px;height:52px;object-fit:cover;display:block;margin-bottom:3px}
+#photos .active{background:#164d43;color:white}
+#gallery h2{font-size:19px;margin:0}
+#gallery p{margin:0;font-size:13px;color:#526b60}
+#prev,#next{display:inline-block;min-width:50px;font-size:23px;background:#e4ece4;border-radius:4px}
+@media(max-width:980px){
+ body{flex-wrap:wrap}#notes{border-top:1px solid #d4ded4;border-left:0;height:39dvh;width:100%;padding:10px 16px 24px}
+ body:has(#notes:not([hidden])) #stage,body:has(#notes:not([hidden])) aside{max-height:61dvh}
+ #noteTabs{margin:0 0 8px}#noteTabs button{padding:4px 0 6px;font-size:14px}
+ #noteContent h2{font-size:16px}#noteContent h3{margin:9px 0 1px}
+ .photoLink{width:121px;float:right;font-size:11px;margin:5px 0 8px 10px;padding-bottom:4px}.photoLink span{padding:2px 0 0 6px}.photoLink:after{margin:0 6px 0 0}
+}
+@media(max-width:760px){
+ body{flex-wrap:nowrap}#stage{min-height:0}.actions{display:flex;margin:6px 0 0;gap:7px}.actions button{flex:1;padding:6px 10px!important;font-size:12px}
+ .group button{font-size:11px;gap:3px}
+ #gallery{padding:12px;width:100vw;height:fit-content;max-height:96dvh}
+ #gallery[open]{gap:10px}#photo{flex:none;height:auto;aspect-ratio:1.6;max-height:56dvh}
+ #gallery p{font-size:12px}#gallery h2{font-size:16px}
+ #photos img{width:69px;height:43px}
+}
 </style></head>
-<body><aside><header><mark>3F</mark><div><h1>服装直播基地</h1><small>1 号厂房 · 概念模型</small></div></header>
+<body><aside><header><mark>3F</mark><div><h1>服装直播基地</h1><small>1 号厂房 · 工业风方案</small></div></header>
+<div class="actions"><button id="galleryBtn">室内效果图 · @@count@@</button><button id="locationBtn">选址与朝向</button></div>
 <div class="divider">查看位置</div><nav id="choices"></nav><div class="divider">显示选项</div>
-<div class="group"><button id="cut">降低墙体</button><button id="labels">空间名称</button><button id="equip">家具设备</button></div>
+<div class="group"><button id="cut">降低墙体</button><button id="labels">空间名称</button><button id="equip">家具设备</button><button id="overhead">灯具管线</button></div>
 <div class="hint">左键旋转 · 右键平移 · 滚轮缩放<br>点标签看局部，按 Esc 回到全层。<br>面积按轴线估算，仅供方案讨论。</div></aside>
-<main id="stage"><div id="pins"></div><div class="title"><div id="spot"></div><div id="caption"></div></div><button id="north" title="朝向图纸上方">北</button><footer><span id="scale"></span><div id="bar"></div></footer><div class="tools"><button id="plus" title="放大">+</button><button id="minus" title="缩小">−</button><button id="home">复位</button></div><div id="loading">正在载入三层模型…</div></main>
+<main id="stage"><svg id="guide" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none"></svg><div id="pins"></div><div class="title"><div id="spot"></div><div id="caption"></div></div><button id="north" title="朝向图纸上方">北</button><footer><span id="scale"></span><div id="bar"></div></footer><div class="tools"><button id="plus" title="放大">+</button><button id="minus" title="缩小">−</button><button id="home">复位</button></div><div id="loading">正在载入三层模型…</div></main>
+<section id="notes" aria-label="西北管理区选址说明" hidden>
+ <div class="noteHead">西北管理区　/　选址与朝向<button class="close" id="noteClose" aria-label="关闭选址说明">×</button></div>
+ <div id="noteTabs"><button id="boss">老板办公室</button><button id="finance">财务室</button></div>
+ <div id="noteContent"></div>
+ <div class="noteFoot">方位参照项目竣工图指北针，近似取向。传统解释沿用《三楼风水选址分析》，仅供空间偏好参考。北侧高出主区 1.2 米，从电梯厅到两室需要走台阶。</div>
+</section>
+<dialog id="gallery" aria-labelledby="photoName">
+ <div class="pictureHead"><h2 id="photoName"></h2><button class="close" id="photoClose" aria-label="关闭效果图">×</button></div>
+ <img id="photo" alt="">
+ <div class="picturesNav"><button id="prev" aria-label="上一张">←</button><p id="materialNote"></p><button id="next" aria-label="下一张">→</button></div>
+ <div id="photos"></div>
+</dialog>
+<script type="application/json" id="assets">@@assets@@</script>
+
 <script id="modelData" type="application/json">@@data@@</script>
-<script>try{@@js@@}catch(e){console.error(e);document.getElementById('loading').innerHTML='<p>未能开启 3D 模式，请使用支持 WebGL 2 的浏览器。下方为整层预览。</p><img src="data:image/png;base64,@@img@@">';}</script></body></html>
+<script>@@js@@</script></body></html>
